@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #f4f6f8;
+    color: #333;
+}
+
+header {
+    background: linear-gradient(to right, #0a2540, #1b4f72);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+header img {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 20px;
+    border: 4px solid white;
+}
+
+header h1 {
+    font-size: 36px;
+}
+
+header p {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+section {
+    padding: 60px 80px;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 28px;
+    margin-bottom: 20px;
+    color: #0a2540;
+}
+
+.about p {
+    max-width: 700px;
+    margin: auto;
+    font-size: 17px;
+}
+
+.skill-box {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.skill-box span {
+    background-color: #0a2540;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+.projects {
+    background-color: #ffffff;
+}
+
+.project-card {
+    background-color: #f4f6f8;
+    padding: 25px;
+    margin: 15px auto;
+    max-width: 600px;
+    border-radius: 10px;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: scale(1.03);
+}
+
+.contact {
+    background-color: #0a2540;
+    color: white;
+}
+
+.contact a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: #00d4ff;
+    color: #0a2540;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+footer {
+    background-color: #081c33;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
